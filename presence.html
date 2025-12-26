@@ -1,0 +1,29 @@
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <title>Marquer Présence</title> 
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="manifest" href="manifest.json">
+</head> 
+<body> 
+ 
+<div class="container"> 
+    <img src="assets/logo.png" class="logo-img" alt="Logo Université">
+    <div class="logo">Système de Présence</div> 
+    <div class="subtitle">Validation de présence</div> 
+ 
+    <input id="matricule" placeholder="Entrer votre matricule"> 
+ 
+    <button onclick="authenticateAndMark()">
+     Marquer ma présence par empreinte
+</button>
+
+    <div class="footer"> 
+        Authentification sécurisée 
+    </div> 
+</div> 
+ 
+<script src="script.js"></script> 
+</body> 
+</html> 

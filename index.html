@@ -1,0 +1,50 @@
+
+<!DOCTYPE html> 
+<html lang="fr"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <title>Inscription Étudiant</title> 
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="manifest" href="manifest.json">
+
+</head> 
+<body> 
+
+<div class="container"> 
+ 
+    <img src="assets/logo.png" class="logo-img" alt="Logo Université"> 
+ 
+    <div class="logo-text"> 
+        ENSET-LOKOSSA 
+    </div> 
+ 
+    <div class="subtitle"> 
+        Système de présence biométrique 
+    </div> 
+
+    <div class="subtitle"> 
+        Inscription 
+    </div> 
+ 
+    <input id="matricule" placeholder="Matricule"> 
+    <input id="nom" placeholder="Nom de famille">
+    <input id="Prénom" placeholder="Prénoms"> 
+    <input id="filiere" placeholder="Filière"> 
+ 
+    <button onclick="register()">S’inscrire</button> 
+ 
+    <div class="footer"> 
+        ©2025 ZidaneD. Tous droits réservés  
+    </div> 
+</div> 
+ 
+<script src="script.js"></script> 
+<script>
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js")
+        .then(() => console.log("Service Worker enregistré"));
+}
+</script>
+
+</body> 
+</html> 

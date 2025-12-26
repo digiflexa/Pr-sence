@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Tableau de bord – Présences</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" style="max-width: 900px;">
+    <img src="assets/logo.png" class="logo-img" alt="Logo Université">
+    <div class="logo-text">TABLEAU DE BORD RESPONSABLE</div>
+    <div class="subtitle">Présences enregistrées</div>
+
+    <table id="presenceTable">
+        <thead>
+            <tr>
+                <th>Matricule</th>
+                <th>Nom</th>
+                <th>Filière</th>
+                <th>Date</th>
+                <th>Heure</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <button onclick="loadPresences()"> Actualiser</button>
+
+    <div class="footer">
+        Accès réservé au responsable
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+    loadPresences();
+    setInterval(loadPresences, 5000); // actualisation auto
+</script>
+
+</body>
+</html>
